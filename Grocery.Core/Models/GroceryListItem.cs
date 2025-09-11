@@ -16,7 +16,6 @@
             GroceryListId = groceryListId;
             ProductId = productId;
             Amount = amount;
-            //Name = $"Item {id}"; Handig voor later?
         }
 
         public Product Product { get; set; } = new(0, "None", 0);
